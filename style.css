@@ -1,0 +1,137 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+header img {
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+header {
+    background: linear-gradient(135deg, #0077ff, #00c6ff);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav li {
+    display: inline-block;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #0077ff;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #0077ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background: #005ecc;
+    transform: translateY(-2px);
+}
+
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 14px;
+    max-width: 900px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    transition: transform 0.3s ease;
+}
+}
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+@media (max-width: 768px) {
+
+    header {
+        padding: 40px 15px;
+    }
+
+    header img {
+        width: 120px;
+    }
+
+   nav ul {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+    }
+
+    nav li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    body {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
